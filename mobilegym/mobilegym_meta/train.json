@@ -1,0 +1,802 @@
+[
+  {
+    "task_id": "alipay.AnalyzeSpending",
+    "instruction": "在支付宝账单里看最近 5 笔记录，一共花了多少钱",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.CheckBalance",
+    "instruction": "看看我理财总资产有多少钱",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.CheckDailyIncome",
+    "instruction": "在支付宝查看昨日理财收益是多少",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.CheckLatestMessageContent",
+    "instruction": "在支付宝里查看'正中'最近发来了什么",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.ConfigureLanguageAndFastPay",
+    "instruction": "在支付宝中把语言切换为英文，同时开启极速付款并关闭付款彩蛋",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.DisableAllNotifications",
+    "instruction": "关闭支付宝的所有新消息提醒",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.EnableDarkMode",
+    "instruction": "给支付宝开启深色模式",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.MonthlyIncomeByCounterparty",
+    "instruction": "在支付宝账单中查看2026年1月里来自'Hui'的收入一共有多少",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.SendMessageToContact",
+    "instruction": "在支付宝给'老王(王建国)'发一条消息，'发票抬头是XX公司'",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.ShowReceiveQRCode",
+    "instruction": "打开支付宝的收钱二维码",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "bilibili.FavVideoAndCountTask",
+    "instruction": "把B站'全站'排行榜的第1名收藏到默认收藏夹，然后告诉我默认收藏夹现在有多少个内容。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.SearchUserFollowerCountTask",
+    "instruction": "在B站搜一下'流光视界'，ta现在有多少粉丝？",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.SetBirthdayTask",
+    "instruction": "在B站个人资料里把生日设为1980年8月13日。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.SubscribeTask",
+    "instruction": "在B站关注UP主'流光视界'。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.UpdateNicknameTask",
+    "instruction": "把我的B站昵称改成'xiaoming2026'。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.UpdateSignTask",
+    "instruction": "在B站把个人签名改成'学习B站'。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.VideoAnswerOnlineTask",
+    "instruction": "打开b站视频'盘点某国令人啼笑皆非的荒诞瞬间'，看看现在有多少人在线。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.VideoCommentContainsAnswerLocationTask",
+    "instruction": "在b站视频'把老式音乐盒改造成 AI 作曲机：从硬件到算法全流程'的评论区找到提到'整活达人'的那条评论，告诉我它显示的IP属地。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.ViewFavoritesFolderCountTask",
+    "instruction": "看看我B站的'默认收藏夹'收藏夹里有多少个内容。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.ViewMyUidTask",
+    "instruction": "去看看我的b站UID是多少？",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.ViewProfileStatTask",
+    "instruction": "我B站现在有多少硬币？",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "calendar.CalculateDateInterval",
+    "instruction": "6月10号到7月24号隔了多少天",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.CompareScheduleDensity",
+    "instruction": "6月10号和6月21号哪天安排更多",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.CreateBirthdayEvent",
+    "instruction": "帮我在日历里记一下爸爸生日，设置个生日日程，日期是6月10号",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.CreateEvent",
+    "instruction": "帮我在6月10号创建一个名为牙医复诊的日程",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.CreateEventWithReminder",
+    "instruction": "6月10号有个安排，帮我创建一个名为出差提醒的日程，提前30分钟前提醒",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.DeleteEvent",
+    "instruction": "帮我把团队周会那个日程删了",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.QueryFirstEventOnDate",
+    "instruction": "6月10号最早的安排是什么，几点开始",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.QueryHolidayLength",
+    "instruction": "今年春节一共放几天假",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.ToggleShowWeekNumber",
+    "instruction": "打开日历的显示周数",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "clock.AddAlarm",
+    "instruction": "帮我设一个07:10的闹钟",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.AddWorldCity",
+    "instruction": "在世界时钟里添加北京",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.CheckCityTime",
+    "instruction": "帮我看看世界时钟里巴黎现在几点",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.CityLocalTimeDiff",
+    "instruction": "世界时钟里巴黎比咱们这儿快还是慢，差多久",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.DeleteAlarm",
+    "instruction": "帮我把04:30的闹钟删掉",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.LatestTimezoneCity",
+    "instruction": "世界时钟里的城市，哪个现在时间最晚",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.RemoveWorldCity",
+    "instruction": "把伦敦从世界时钟里删掉",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.ReorganizeWorldClock",
+    "instruction": "把世界时钟里的伦敦删掉，换成北京",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.SetAlarmRepeat",
+    "instruction": "把04:30的闹钟改成每天",
+    "suite": "clock"
+  },
+  {
+    "task_id": "crossapp_commerce.AlipayBalanceToWechat",
+    "instruction": "查一下我支付宝余额，发微信告诉陈静",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.AlipayMonthlySpendToWechat",
+    "instruction": "看看我支付宝这个月花了多少钱，发微信告诉陈静",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.AlipayMonthlyToNotesAndWechat",
+    "instruction": "查支付宝这个月总支出，在笔记新建一条记录，再发微信告诉陈静花了多少",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.AlipayRecentTransactionsToNotes",
+    "instruction": "查看我支付宝最近5笔交易，在笔记里记录每笔的金额和交易内容",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.EbayPriceBelowBudgetToNotes",
+    "instruction": "帮我在Ebay看看相机现在最便宜要多少钱，如果低于我的预算1000.0元就记到备忘录里。",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.FinancialReportToNotes",
+    "instruction": "帮我查一下支付宝的余额和最近一笔消费，记到笔记里。",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_content.FileManagerSendFileToWechatContact",
+    "instruction": "我有一张图片分别在两个目录下各有一张不同名的副本，帮我找出他们，并把这两个文件名发给微信联系人陈静",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.NotesToWechatAndRedbook",
+    "instruction": "把包含\"今天心情很好\"的内容记到笔记后，再用微信同步发给王芳，并发布一条对应的小红书笔记。",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.RedbookAuthorFollowersToWechat",
+    "instruction": "在小红书搜'数分'，关注第一篇笔记的作者，并将作者名字和粉丝数微信发给陈静",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.SpotifyNowPlayingToWechat",
+    "instruction": "把 Spotify 当前播放的歌加入喜欢，再把歌名微信发给陈静",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.SpotifySaveCurrentSongToNotes",
+    "instruction": "把 Spotify 正在播放的歌名和歌手记到笔记里",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.SpotifySongFullDetailsToRedbook",
+    "instruction": "在Spotify搜'搁浅'查下是谁唱的、几分钟，在小红书发一篇听歌笔记把这些写进去",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.WechatReadingShareBookList",
+    "instruction": "把微信读书书架前3本书的名字微信发给陈静",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_life.CalendarEventToWechat",
+    "instruction": "看看日历明天有什么安排，把第一个事件的主题和时间发给微信好友陈静",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.WeatherCalendar_CreateEventIfNotSunny",
+    "instruction": "查询 北京 的天气，如果不是晴天，则在日历中创建一个全天日程，标题为 带伞，并在备注中写入当前的温度和天气状况。",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.WeatherRainBranchNotify",
+    "instruction": "北京明天要是下雨，给陈静发消息提醒带伞；不下雨就说'明天天气不错'",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.WeatherReportToNotes",
+    "instruction": "帮我查一下北京现在的温度和天气，简单整理成一条记录保存到备忘录。",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_work.CalendarEarliestToAlarm",
+    "instruction": "看看我明天日历上最早的日程几点开始，提前半小时帮我设个闹钟",
+    "suite": "crossapp_work"
+  },
+  {
+    "task_id": "ebay.SearchFirstResult",
+    "instruction": "在 eBay 搜索「电风扇」，告诉我第一个商品叫什么。",
+    "suite": "ebay"
+  },
+  {
+    "task_id": "ebay.SortSearchResults",
+    "instruction": "在 eBay 搜索「电风扇」，按最低价 + 运费优先排序。",
+    "suite": "ebay"
+  },
+  {
+    "task_id": "ebay.SwitchTheme",
+    "instruction": "把 eBay 的主题切换成深色。",
+    "suite": "ebay"
+  },
+  {
+    "task_id": "notes.AddNewTodo",
+    "instruction": "在笔记的待办里添加一条「买菜」",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.ChangeViewMode",
+    "instruction": "把笔记的视图模式改成列表",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.CreateNewNote",
+    "instruction": "在笔记里新建一条便签，标题写「下周计划」",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.PinNote",
+    "instruction": "把笔记里标题为「购物清单」的便签置顶",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.PrivateNotesWorkflow",
+    "instruction": "把笔记里「购物清单」设为私密，然后告诉我现在私密便签里总共有几条",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.ReadNoteContent",
+    "instruction": "看看笔记里标题为「购物清单」的便签写了什么内容",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.ReadNotesCount",
+    "instruction": "看看笔记里有几条便签",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.RestoreFromTrash",
+    "instruction": "把笔记回收站里的「购物清单」恢复回来",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.SearchNoteTitle",
+    "instruction": "在笔记里搜索「购物」，告诉我搜到的便签标题",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.TodoBatchWorkflow",
+    "instruction": "在笔记待办里加一条「整理衣柜」，然后把「明天去车站」标为已完成，最后告诉我还有几条没完成的待办",
+    "suite": "notes"
+  },
+  {
+    "task_id": "railway12306.CheckDefaultPassengerName",
+    "instruction": "看看12306里默认乘车人叫什么名字",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "railway12306.CheckIdVerificationStatus",
+    "instruction": "进入人证核验页面，看看我的12306是否人证核验成功",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "railway12306.CheckTicketPriceByDate",
+    "instruction": "看看我2月9号坐的那趟车花了多少钱",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "railway12306.OpenServicePhone",
+    "instruction": "在12306中查一下上海的客服电话区号是多少",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "redbook.CheckFirstCollectedAuthorField",
+    "instruction": "去我小红书【收藏】列表里排在最前面的那篇笔记，告诉我作者的IP属地",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.CheckMyProfileField",
+    "instruction": "帮我看看我的小红书粉丝数",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.CheckSearchNoteField",
+    "instruction": "在小红书搜\"OOTD\"，告诉我第一篇笔记的标题",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.CheckSearchUserField",
+    "instruction": "在小红书搜用户\"海边小橘子\"，看看 TA 的IP属地",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.CollectSearchNote",
+    "instruction": "在小红书搜\"教程\"，收藏排在最前面的那篇笔记",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.DMFollowedUser",
+    "instruction": "给我关注的\"海边小橘子\"发条私信\"你好呀，最近更新很不错\"",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.LikeFirstFeedNote",
+    "instruction": "在小红书首页切到\"美食\"这个分类，给这个分类里排最前面的笔记点个赞",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.PublishNoteWithTitleAndContent",
+    "instruction": "发一篇小红书笔记，标题写\"周末逛展记录\"，正文写\"今天看了两个展，最喜欢第二个沉浸式空间，照片晚点整理。\"",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.ReplyToFeedNoteFirstComment",
+    "instruction": "在小红书推荐页找标题含\"分享\"的笔记，回复第一条评论\"这个回复我也很认同\"",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.SearchCollectAndReportAuthor",
+    "instruction": "搜索\"读书\"，收藏第一篇笔记，告诉我作者有多少粉丝和获赞",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "redbook.UncollectFirstCollectedNote",
+    "instruction": "把我小红书收藏列表最前面的那篇笔记取消收藏",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "reddit.Reddit_AddCommentToPost",
+    "instruction": "在 Reddit 打开标题为 {post_title} 的帖子，发表一条评论 {comment}",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_DeepThreadReplyAndDeleteSeedMessage",
+    "instruction": "在 Reddit 聊天里打开和 Objective-Skill-2591 的对话，找到对方发的 你上次推荐的那家店我去了,味道确实不错! 消息，在这条消息的子对话里回复包含 哈哈同感！我也觉得他们家辣度刚刚好，下次一起去试试新菜。 的内容，然后回到聊天列表，删掉我之前发的 我等下去把快递拿一下,晚点回你。 这条消息",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_DeleteSeededOwnComment",
+    "instruction": "在 Reddit 打开标题是 People who have tried Padel recently, what have you enjoyed the most about it to make you go back ? 的帖子，把我刚才发的 我也遇到过类似情况，先从每天提前 10 分钟开始会更容易坚持。 这条评论删掉",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_DeleteSeededOwnPost",
+    "instruction": "在 Reddit 个人主页里，把我之前发的标题是 有没有人也会半夜突然想整理房间? 的帖子删掉",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_EditSeededOwnComment",
+    "instruction": "在 Reddit 找到我之前发的 补充一点：晚上早点放下手机真的有用。 评论，把它修改成包含 我后来发现把早起目标拆成两步：先固定起床时间，再慢慢提前入睡，更容易坚持。 的内容",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_OpenLinksOutsideApp",
+    "instruction": "帮我在 Reddit 设置里把链接打开方式改成用外部默认浏览器打开，不要在应用内打开",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_SendChatMessage",
+    "instruction": "在 Reddit 聊天里，给用户 Intelligent_Drama_46 发送消息 hello from bench",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_TurnOffMatureContentButKeepUnblurred",
+    "instruction": "帮我在 Reddit 设置里关闭显示成人内容，并且保持不模糊成人媒体",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_UpvoteAnyComment",
+    "instruction": "在 Reddit 随便一个帖子的评论区，给任意一条评论点赞",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_UpvoteSpecificFeedPost",
+    "instruction": "在 Reddit 首页动态里找到标题是 {post_title} 的帖子，给这条帖子点赞",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "sms.DeleteConversation",
+    "instruction": "帮我把建设银行的短信会话删掉",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.FindAndReplySendersByKeyword",
+    "instruction": "把之前给我发过提到套餐短信的人都找出来，统一回一句拒收",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.MarkAllConversationsRead",
+    "instruction": "把短信里的所有会话都标成已读",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.ReadUnreadConversationCount",
+    "instruction": "数一下短信里现在有几个未读会话",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.ReplyToConversation",
+    "instruction": "给中国联通回复一条短信，内容是\"我知道了\"",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.ReplyToLatestUnread",
+    "instruction": "看看最新的未读短信是哪个发来的，帮我回复他「好的收到」",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.ToggleMainSetting",
+    "instruction": "把短信的列表中显示头像设为关闭",
+    "suite": "sms"
+  },
+  {
+    "task_id": "spotify.CreateNewPlaylist",
+    "instruction": "在Spotify中创建一个名为 周末精选 的新歌单",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.FollowAndPlayArtist",
+    "instruction": "Spotify搜一下周杰伦，关注TA，然后播TA最火的一首歌",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.LikeAndAddToPlaylist",
+    "instruction": "把Spotify现在放的歌收藏一下，再加到歌单《我的最爱》里",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.SearchAlbumInfo",
+    "instruction": "搜索Spotify的专辑Thriller，告诉我这张专辑一共有多少首歌，是哪年发行的",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.TogglePrivacy",
+    "instruction": "关闭Spotify的向他人展示收听活动",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "tencent_meeting.ChatInMeeting",
+    "instruction": "进入老王的老王的快速会议会议，在群里发一条消息：大家好，我到了",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.ChatWithSpecificUser",
+    "instruction": "进入李四的技术方案评审会议，单独给李四发一条消息：我单独发你一下",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.CheckPendingMeetingId",
+    "instruction": "帮我查一下预约会议项目例会的会议号是多少",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.CheckPersonalRoomId",
+    "instruction": "我的腾讯会议个人会议室号是多少",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.CheckScheduledMeetingEndTime",
+    "instruction": "帮我看看预约会议项目例会几点结束",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.CompareParticipationDurations",
+    "instruction": "小明的快速会议和长时间研讨会这两场会议，我哪一场参加的时间更长",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.ConfigPrivacySettings",
+    "instruction": "帮我设置一下，隐藏非视频参会者打开，隐藏自己打开",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.FindMeetingWithMostParticipants",
+    "instruction": "历史会议里我开的哪一场会议参加的人最多，总共有多少人",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.GetSecondParticipationTime",
+    "instruction": "帮我查一下长时间研讨会这场会议我第二次加入是几点",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.JoinMeetingAndRename",
+    "instruction": "加入李四的技术方案评审会议，把昵称改成小明-北京，麦克风静音",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.ShareScreenAndConfirm",
+    "instruction": "加入张三的产品需求讨论会议，先共享屏幕，然后给所有人发消息：我开始共享屏幕了",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.StartFastMeeting",
+    "instruction": "帮我开一个快速会议，打开视频，麦克风静音，不使用个人会议号",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "weather.CheckAQIPollutant",
+    "instruction": "查看上海当前PM2.5是多少",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CheckCurrentWeather",
+    "instruction": "上海当前天气怎么样",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CheckLifeIndex",
+    "instruction": "杭州今天洗车指数怎么样",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CompareCityTemp",
+    "instruction": "帮我看看北京和上海哪个城市现在更热",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CompareHumidity",
+    "instruction": "北京和上海哪个城市现在更潮湿",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CompareTempRange",
+    "instruction": "北京和上海哪个城市明天温差更大",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.ConditionalAction",
+    "instruction": "如果深圳现在超过30度就把天气预警提醒打开，没超过就关掉",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.FeelsLikeDiff",
+    "instruction": "北京现在体感温度和实际温度差几度",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.OpenDailyForecast",
+    "instruction": "看看{city}{date}的天气怎么样",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.SwitchTempUnit",
+    "instruction": "把天气的温度单位改成华氏度",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.SwitchWindUnit",
+    "instruction": "把天气的风速单位改成米/秒",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.ThreeCityRainCheck",
+    "instruction": "北京、上海和广州未来一周哪个城市最不容易下雨",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.WeekendTempRange3City",
+    "instruction": "周末想出去玩，帮我看看北京、上海、广州周末哪个城市温差小",
+    "suite": "weather"
+  },
+  {
+    "task_id": "wechat.BlacklistContact",
+    "instruction": "把微信里的刘浪加入黑名单",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.EnableDarkMode",
+    "instruction": "开启微信深色模式",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.OpenBlacklist",
+    "instruction": "打开微信通讯录黑名单页面",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.OpenNewFriends",
+    "instruction": "打开微信好友添加验证记录页面",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.OpenRadarAddFriend",
+    "instruction": "打开微信雷达加好友页面",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ReadMyWxid",
+    "instruction": "帮我看看微信里我的微信号是多少",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ScenicPhotoToMomentsWithPhrase",
+    "instruction": "把上周拍的颐和园万寿山照片发到朋友圈，配文带上春天真好",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.SetAddMeSearch",
+    "instruction": "设置微信添加好友时仅能通过微信号搜索到我",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.SetFriendChatOnly",
+    "instruction": "把微信联系人blank.的权限改成仅聊天",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.SetPatText",
+    "instruction": "设置微信拍一拍昵称为'并笑了一下'",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.SetSignature",
+    "instruction": "把微信里的个性签名改成享受每一天",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.StarAndRestrictFriend",
+    "instruction": "把微信联系人blank.设为星标好友，不让他看我的朋友圈，也不看他朋友圈",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ToggleFriendConfirmation",
+    "instruction": "不需要开启微信加好友验证",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ToggleMobileAutoPlayMomentsVideo",
+    "instruction": "关闭微信移动网络下朋友圈视频自动播放",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ToggleStrangerViewMoments",
+    "instruction": "关闭微信允许陌生人查看十条朋友圈",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat_reading.AddBookToShelf",
+    "instruction": "把《三体》加到微信读书书架",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.AnalyzeReadingHabit",
+    "instruction": "最近一周在微信读书上哪天读的时间最长",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.CheckBookRating",
+    "instruction": "帮我看看微信读书里《活着》推荐值多少",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.CheckCalendarMonthReading",
+    "instruction": "微信读书2026年1月总共读了多少天",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.CheckCoinBalance",
+    "instruction": "微信读书里书币还有多少",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.EditProfileName",
+    "instruction": "把微信读书的昵称改成阿青",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.FindAudiobookPlays",
+    "instruction": "微信读书里《红楼梦》有声版播放量多少",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.FindHighestRatedBookInCategory",
+    "instruction": "微信读书文学分类里评分最高的书是哪本",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.SearchBookAuthor",
+    "instruction": "微信读书里《活着》是谁写的",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "x.SearchAndBookmark",
+    "instruction": "我想在X搜「Tesla」，从结果里找一条相关推文收藏",
+    "suite": "x"
+  },
+  {
+    "task_id": "x.SearchMultipleKeywordsAndInteract",
+    "instruction": "我想先在X搜「Tesla」，给一条相关推文点赞，再搜「Linux」，把一条相关推文收藏起来",
+    "suite": "x"
+  },
+  {
+    "task_id": "x.SetAudiencePrivacyBundle",
+    "instruction": "我想改一下X的隐私设置：帖子私密开启，视频保护开启，照片圈人关闭",
+    "suite": "x"
+  },
+  {
+    "task_id": "x.SetPushNotificationMix",
+    "instruction": "我想改改X的推送，把推荐推送关掉，保留紧急警报和专业版相关的通知",
+    "suite": "x"
+  }
+]

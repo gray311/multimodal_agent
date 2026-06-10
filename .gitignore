@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+results/
+ckpt/
+wandb/
+slime/logs/
+.DS_Store
+*.swp

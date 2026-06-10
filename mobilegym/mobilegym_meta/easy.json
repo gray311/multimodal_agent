@@ -1,0 +1,202 @@
+[
+  {
+    "task_id": "sms.OpenConversationBySender",
+    "instruction": "打开来自中国电信的短信会话",
+    "suite": "sms"
+  },
+  {
+    "task_id": "alipay.EnableDarkMode",
+    "instruction": "给支付宝开启深色模式",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.CheckBalance",
+    "instruction": "看看我理财总资产有多少钱",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "clock.ToggleAlarm",
+    "instruction": "关闭04:30的闹钟",
+    "suite": "clock"
+  },
+  {
+    "task_id": "wechat.ReadMyWxid",
+    "instruction": "帮我看看微信里我的微信号是多少",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "weather.CheckCurrentTemp",
+    "instruction": "帮我看看北京现在多少度",
+    "suite": "weather"
+  },
+  {
+    "task_id": "alipay.CheckDailyIncome",
+    "instruction": "在支付宝查看昨日理财收益是多少",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "alipay.ShowReceiveQRCode",
+    "instruction": "打开支付宝的收钱二维码",
+    "suite": "alipay"
+  },
+  {
+    "task_id": "bilibili.OpenRankingTask",
+    "instruction": "打开B站排行榜。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.SetSexTask",
+    "instruction": "把B站账号资料里的性别改成'男'。",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "bilibili.ViewProfileStatTask",
+    "instruction": "我B站现在有多少硬币？",
+    "suite": "bilibili"
+  },
+  {
+    "task_id": "calendar.ChangeDefaultReminder",
+    "instruction": "把日历默认提前提醒改成15分钟前",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.ConfigAllReminders",
+    "instruction": "把日历默认提前提醒改成30分钟前，全天提醒改成当天零点，稍后提醒改成30分钟后",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.ToggleShowWeekNumber",
+    "instruction": "打开日历的显示周数",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "ebay.SwitchTheme",
+    "instruction": "把 eBay 的主题切换成深色。",
+    "suite": "ebay"
+  },
+  {
+    "task_id": "map.CheckDriveRoute",
+    "instruction": "帮我查一下到故宫的驾车路线",
+    "suite": "map"
+  },
+  {
+    "task_id": "notes.CreateFolderAndMoveNote",
+    "instruction": "在笔记里新建一个「重要」文件夹，然后把「购物清单」移到这个文件夹里",
+    "suite": "notes"
+  },
+  {
+    "task_id": "notes.ReadNotesCount",
+    "instruction": "看看笔记里有几条便签",
+    "suite": "notes"
+  },
+  {
+    "task_id": "railway12306.CheckDefaultPassengerName",
+    "instruction": "看看12306里默认乘车人叫什么名字",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "redbook.CheckMyProfileField",
+    "instruction": "帮我看看我的小红书粉丝数",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "reddit.Reddit_CreatePostToCommunity",
+    "instruction": "帮我在 Reddit 向 r/China_irl 社区发布一篇帖子，标题包含 Bench post，内容包含 This is a benchmark post body",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_DeleteSeededChatMessage",
+    "instruction": "在 Reddit 聊天里打开和 Objective-Skill-2591 的对话，把我发的 我等下去把快递拿一下，晚点回你。 这条消息删掉",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "reddit.Reddit_UpdateProfileBio",
+    "instruction": "帮我进入 Reddit 个人资料编辑页面，把个人简介改成包含 最近在学做家常川菜，也在练早起打卡。 的内容并保存",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "spotify.TogglePrivacy",
+    "instruction": "关闭Spotify的向他人展示收听活动",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "tencent_meeting.CheckContactCount",
+    "instruction": "我腾讯会议的通讯录里有多少位好友",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "tencent_meeting.CheckPersonalRoomId",
+    "instruction": "我的腾讯会议个人会议室号是多少",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "weather.CheckCurrentWeather",
+    "instruction": "上海当前天气怎么样",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.EnableNightDnd",
+    "instruction": "打开天气的夜间免打扰",
+    "suite": "weather"
+  },
+  {
+    "task_id": "wechat.DeauthorizeApp",
+    "instruction": "取消微信对拼多多的授权",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.EnableDarkMode",
+    "instruction": "开启微信深色模式",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.OpenNewFriends",
+    "instruction": "打开微信好友添加验证记录页面",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.OpenRadarAddFriend",
+    "instruction": "打开微信雷达加好友页面",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ReadContactRegion",
+    "instruction": "帮我看看微信里blank.是哪里人",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ToggleFriendConfirmation",
+    "instruction": "不需要开启微信加好友验证",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat_reading.CheckBookRating",
+    "instruction": "帮我看看微信读书里《活着》推荐值多少",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.CheckCoinBalance",
+    "instruction": "微信读书里书币还有多少",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.ManageShelf",
+    "instruction": "把微信读书书架里《红楼梦》移出去",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "wechat_reading.UnfollowUser",
+    "instruction": "在微信读书取消关注508",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "x.PostWithImageAndReply",
+    "instruction": "我想在X发一条推文说「今天天气真不错。」，再给自己这条推文回复一句「这是我对自己这条推文的回复。」",
+    "suite": "x"
+  },
+  {
+    "task_id": "x.SendDmToConversation",
+    "instruction": "我想在X私信里找到和@unknown的聊天框，发一句「Hello from benchmark.」",
+    "suite": "x"
+  }
+]

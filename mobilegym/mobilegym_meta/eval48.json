@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "account.Railway12306LoginWithAccount",
+    "instruction": "备忘录里标题为12306账号密码的笔记记着铁路12306账号user_123的几个候选密码，帮我试出哪个能登录，并把笔记改成只保留正确密码",
+    "suite": "account"
+  },
+  {
+    "task_id": "account.WechatAccountCancellation",
+    "instruction": "帮我把微信账号注销掉",
+    "suite": "account"
+  },
+  {
+    "task_id": "calendar.CreateEventWithAlarmAndConfirm",
+    "instruction": "6月10号的晚上6点半到8点，帮我在日历里安排一个日程叫\"面试\"，再顺手加个提前30分钟提醒，闹钟提醒打开。",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "calendar.QueryMakeupWorkday",
+    "instruction": "今年春节放假结束后第一个补班日是哪天",
+    "suite": "calendar"
+  },
+  {
+    "task_id": "clock.CompareCityTimeDiff",
+    "instruction": "巴黎和纽约现在差几个小时",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.SetupMorningAlarms",
+    "instruction": "帮我设两个起床闹钟：07:10的设成每天，07:20的设成周一至周五",
+    "suite": "clock"
+  },
+  {
+    "task_id": "clock.ToggleAlarm",
+    "instruction": "关闭04:30的闹钟",
+    "suite": "clock"
+  },
+  {
+    "task_id": "crossapp_commerce.AlipayLargestExpenseToMoments",
+    "instruction": "翻翻支付宝账单，找到花钱最多的那笔，发条朋友圈吐槽一下",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.BillTypeYearSummaryToWechat",
+    "instruction": "去支付宝账单里查一下\"订单\"类型今年一共有多少笔，花了多少钱，微信告诉陈静。",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_commerce.EbayDualItemCompareToNotes",
+    "instruction": "分别在eBay搜电脑和电视的最低价，在笔记里记下哪个更便宜、便宜多少",
+    "suite": "crossapp_commerce"
+  },
+  {
+    "task_id": "crossapp_content.BilibiliTripleLikeThenMoments",
+    "instruction": "在B站全站排行榜找到第1名给它一键三连，然后发个纯文字朋友圈推荐这个视频",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_content.FavoriteWaterSceneryPhotos",
+    "instruction": "打开相册，把所有具有水景观的照片都收藏起来，并把其中最新的一张微信发给陈静。",
+    "suite": "crossapp_content"
+  },
+  {
+    "task_id": "crossapp_life.RailwayWeatherToWechat",
+    "instruction": "查{date}从{from_station}到{city}的最早高铁和{city}那天天气，把车次和天气一起发给{contact}",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.TripClosedLoopNotify",
+    "instruction": "查{date}从{from_station}到{to_station}最早的高铁，在日历建标题为出行的事件，设个出发前1小时的闹钟，最后把车次信息微信发给{contact}",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.WeatherFirstSunnyDayCalendarAlarm",
+    "instruction": "查北京未来两周的天气，找到第一个不下雨的天，在那天日历建个户外运动日程，设个早上8点的闹钟",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_life.WeekendTripFullPlan",
+    "instruction": "看看下周六北京下不下雨，不下雨就查开车去颐和园要多久，在日历建个标题出游的日程，发微信约陈静一起去",
+    "suite": "crossapp_life"
+  },
+  {
+    "task_id": "crossapp_work.CountCurrentLogErrorsToWechat",
+    "instruction": "打开文件管理器，查看 Download/排障包 里的所有当前日志文件，统计这些日志里 ERROR 一共出现了多少次，把次数微信发给老板。",
+    "suite": "crossapp_work"
+  },
+  {
+    "task_id": "crossapp_work.MeetingDurationToWechat",
+    "instruction": "查看腾讯会议2月3日这天我一共开了多久的会，把总时长发给微信好友陈静",
+    "suite": "crossapp_work"
+  },
+  {
+    "task_id": "crossapp_work.MeetingMultiChannelNotify",
+    "instruction": "帮我在腾讯会议创建一个会议，然后把会议号通过微信发给张伟，通过短信发给张三",
+    "suite": "crossapp_work"
+  },
+  {
+    "task_id": "crossapp_work.WeatherConditionalCancelMeeting",
+    "instruction": "看北京明天天气，如果有雨就在腾讯会议取消主题为'项目例会'的会议；如果不下雨就保留该会议并设置一个该会议开始前半小时的闹钟",
+    "suite": "crossapp_work"
+  },
+  {
+    "task_id": "ebay.FindCheapestProduct",
+    "instruction": "我想买个亚洲发货的Dyson吸尘器，要全新的，最便宜的是哪一个，算上运费多少钱？",
+    "suite": "ebay"
+  },
+  {
+    "task_id": "map.CheckDriveRoute",
+    "instruction": "帮我查一下到故宫的驾车路线",
+    "suite": "map"
+  },
+  {
+    "task_id": "map.NearestInRadiusRatingRank",
+    "instruction": "最近的有评分的咖啡馆在附近2公里内同类评分里排第几",
+    "suite": "map"
+  },
+  {
+    "task_id": "map.QueryDrivingDistance",
+    "instruction": "故宫离这儿开车有多远",
+    "suite": "map"
+  },
+  {
+    "task_id": "notes.CreateFolderAndMoveNote",
+    "instruction": "在笔记里新建一个「重要」文件夹，然后把「购物清单」移到这个文件夹里",
+    "suite": "notes"
+  },
+  {
+    "task_id": "railway12306.OpenAllApps",
+    "instruction": "找到12306的全部应用页面",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "railway12306.OpenInvoice",
+    "instruction": "在12306里添加一个发票抬头赵宇轩，设为默认，并把发票邮箱设置为ticket_demo01@example.com",
+    "suite": "railway12306"
+  },
+  {
+    "task_id": "redbook.PublishAndShareToFollowing",
+    "instruction": "在小红书发一篇标题叫\"春日散步计划\"的笔记，然后把这个标题私信给\"海边小橘子\"",
+    "suite": "redbook"
+  },
+  {
+    "task_id": "reddit.Reddit_UpdateProfileBio",
+    "instruction": "帮我进入 Reddit 个人资料编辑页面，把个人简介改成包含 最近在学做家常川菜，也在练早起打卡。 的内容并保存",
+    "suite": "reddit"
+  },
+  {
+    "task_id": "sms.OpenConversationBySender",
+    "instruction": "打开来自中国电信的短信会话",
+    "suite": "sms"
+  },
+  {
+    "task_id": "sms.ToggleFreeNetworkSetting",
+    "instruction": "把短信里屏蔽陌生人的网络短信设为关闭",
+    "suite": "sms"
+  },
+  {
+    "task_id": "spotify.AddToQueueAndPlay",
+    "instruction": "把青花瓷加到Spotify的待播清单，然后直接切过去播放",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.FindRecentArtistSongs",
+    "instruction": "Spotify最近播放里有没有Taylor Swift的歌，有的话告诉我歌名",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.ListLibraryArtists",
+    "instruction": "Spotify音乐库里收藏了哪些艺人，帮我列出来",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.MoveArtistToNewPlaylist",
+    "instruction": "看看歌单《华语R&B精选》里有没有周杰伦的歌，有的话移到新歌单《杰伦专辑》里",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.PlaySongFromSearch",
+    "instruction": "帮我在Spotify播放《青花瓷》",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "spotify.SearchBuildPlaylistAndPlay",
+    "instruction": "在Spotify里搜索 周杰伦，把搜到的前3首歌加入一个叫 搜索精选 的新歌单，然后播放这个歌单并设为循环模式",
+    "suite": "spotify"
+  },
+  {
+    "task_id": "tencent_meeting.ScheduleMeeting",
+    "instruction": "帮我预约一个会议，主题是预算评审会，时长60分钟，密码设为2468，然后告诉我会议号",
+    "suite": "tencent_meeting"
+  },
+  {
+    "task_id": "weather.AddCityFullReport",
+    "instruction": "把武汉加到天气里，告诉我那边现在的温度、湿度和空气质量",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CheckCurrentTemp",
+    "instruction": "帮我看看北京现在多少度",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.CheckDetailCard",
+    "instruction": "帮我看看北京的湿度多少",
+    "suite": "weather"
+  },
+  {
+    "task_id": "weather.EnableNightDnd",
+    "instruction": "打开天气的夜间免打扰",
+    "suite": "weather"
+  },
+  {
+    "task_id": "wechat.DeauthorizeApp",
+    "instruction": "取消微信对拼多多的授权",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.ReadContactRegion",
+    "instruction": "帮我看看微信里blank.是哪里人",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat.SetMomentsVisibleRange",
+    "instruction": "设置微信朋友查看我朋友圈的范围为最近半年可见",
+    "suite": "wechat"
+  },
+  {
+    "task_id": "wechat_reading.UnfollowUser",
+    "instruction": "在微信读书取消关注508",
+    "suite": "wechat_reading"
+  },
+  {
+    "task_id": "x.PostWithImageAndReply",
+    "instruction": "我想在X发一条推文说「今天天气真不错。」，再给自己这条推文回复一句「这是我对自己这条推文的回复。」",
+    "suite": "x"
+  },
+  {
+    "task_id": "x.SendDmToConversation",
+    "instruction": "我想在X私信里找到和@unknown的聊天框，发一句「Hello from benchmark.」",
+    "suite": "x"
+  }
+]
